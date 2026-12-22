@@ -1,74 +1,87 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="css/style.css">
-    <title>Homepage</title>
+    <title data-i18n="meta.title.index">Jason Bodde | Software Developer</title>
+    <meta name="description" content="Portfolio of Jason Bodde, Software Developer student at ROC Mondriaan and intern at Go-Trex. View my projects, internship and contact details." data-i18n-content="meta.description.index">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
     <header>
         <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
             <div class="container-fluid">
-                <a class="navbar-brand active" href="index.html">Home</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <a class="navbar-brand" href="index.html" aria-current="page" data-i18n="nav.home">Home</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation" data-i18n-aria-label="nav.toggle">
                     <span class="navbar-toggler-icon"></span>
                 </button>
                 <div class="collapse navbar-collapse" id="navbarNav">
-                    <ul class="navbar-nav ms-auto">
+                    <ul class="navbar-nav ms-auto align-items-lg-center">
                         <li class="nav-item">
-                            <a class="nav-link" href="about-me.html">About-me</a>
+                            <a class="nav-link" href="about-me.html" data-i18n="nav.about">About me</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="#stage">Stage</a>
+                            <a class="nav-link" href="#stage" data-i18n="nav.stage">Internship</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="#projects">Projects</a>
+                            <a class="nav-link" href="#projects" data-i18n="nav.projects">Projects</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="portfolio.html">Portfolio Info</a>
+                            <a class="nav-link" href="portfolio.html" data-i18n="nav.portfolio">Portfolio info</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="#contact">Contact</a>
+                            <a class="nav-link" href="#contact" data-i18n="nav.contact">Contact</a>
+                        </li>
+                        <li class="nav-item ms-lg-3 my-2 my-lg-0">
+                            <div class="btn-group btn-group-sm" role="group" aria-label="Language" data-i18n-aria-label="nav.language">
+                                <button type="button" class="btn btn-outline-light lang-btn" data-lang="en">EN</button>
+                                <button type="button" class="btn btn-outline-light lang-btn" data-lang="nl">NL</button>
+                            </div>
                         </li>
                     </ul>
                 </div>
             </div>
         </nav>
     </header>
+
     <main>
+        <!-- Intro -->
         <div class="container mt-5">
             <div class="row justify-content-center">
                 <div class="col-md-10">
                     <div class="card bg-secondary shadow-lg border rounded-4">
                         <div class="card-body text-center p-5 text-white">
-                            <h2 class="display-4 fw-bold mb-3 text-white">Portfolio van Jason Bodde</h2>
-                            <p class="lead text-white">Welkom bij mijn portfolio en neem een kijkje op mijn website.</p>
+                            <h1 class="display-4 fw-bold mb-3 text-white" data-i18n="home.title">Portfolio of Jason Bodde</h1>
+                            <p class="lead text-white" data-i18n="home.subtitle">Welcome to my portfolio, feel free to have a look around.</p>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
-        <!-- Profile Card and About Me Section -->
+
+        <!-- Short About me -->
         <div class="container mt-5">
-            <div class="row justify-content-center">
-                <!-- Profile Card and About Me Section -->
+            <div class="row justify-content-center g-4">
+                <!-- Profile photo (temporarily hidden). To show it again: uncomment this block
+                     and change the About me column below from col-md-10 back to col-md-8.
                 <div class="col-md-4">
-                    <div class="card h-100 border rounded-4" style="width: 100%;">
-                        <img src="img/portfolio_foto1.jpg" class="card-img-top rounded-4" alt="ik" style="height: 100%; object-fit: cover;">
+                    <div class="card h-100 border rounded-4">
+                        <img src="img/portfolio_foto1.jpg" class="card-img-top rounded-4 profile-photo" alt="Photo of Jason Bodde" data-i18n-alt="img.profile" width="1500" height="2000">
                     </div>
                 </div>
+                -->
 
-                <!-- About Me Section -->
-                <div class="col-md-8">
+                <div class="col-md-10">
                     <div class="about-me bg-dark p-4 rounded-4 h-100 border">
-                        <h2 class="text-white mb-4 text-center fw-bold display-5">Over Mij</h2>
-                        <p class="text-white fs-4">Hallo, mijn naam Jason Bodde en ik ben een harde en georganiseerde persoon die altijd op tijd en nauwkeurig werkt. Ik streef ernaar om mijn taken met precisie en aandacht voor detail uit te voeren, en ik hecht veel waarde aan het behalen van deadlines. Mijn gestructureerde aanpak helpt mij om complexe projecten efficiënt te voltooien en goede resultaten te leveren.</p>
+                        <h2 class="text-white mb-4 text-center fw-bold display-5" data-i18n="home.about.title">About me</h2>
+                        <p class="text-white fs-4" data-i18n="home.about.text">Hi, my name is Jason Bodde. I'm studying to become a Software Developer at ROC Mondriaan (2024–2027) and I'm currently doing my internship as a Software Developer at Go-Trex. I enjoy building websites and games, and I'm always keen to learn new languages and techniques. On this site you'll find my projects, my internship and how to get in touch with me.</p>
                         <div class="text-center mt-4">
                             <a href="about-me.html" class="btn btn-primary btn-lg px-4 py-2 rounded-pill">
-                                <i class="bi bi-person me-2"></i>Lees Meer Over Mij
+                                <i class="bi bi-person me-2"></i><span data-i18n="home.about.button">Read more about me</span>
                             </a>
                         </div>
                     </div>
@@ -76,99 +89,94 @@
             </div>
         </div>
 
-       <!-- Programming Languages Section -->
-<div class="container mt-5">
-    <div class="row justify-content-center">
-        <div class="col-md-10">
-            <div class="card bg-secondary shadow-lg border rounded-4">
-                <div class="card-body text-center p-5 text-white">
-                    <h2 class="display-4 fw-bold mb-4 text-white">Programmeertalen</h2>
-                    <div class="row g-4">
-                        <!-- HTML -->
-                        <div class="col-md-4">
-                            <div class="card h-100 border shadow-sm rounded-4">
-                                <div class="card-body text-center d-flex flex-column justify-content-center">
-                                    <img src="img/HTML5.png" alt="HTML5 Logo" class="img-fluid mb-3 mx-auto" style="height: 80px; width: auto; object-fit: contain;">
-                                    <h5 class="card-title">HTML5</h5>
-                                    <p class="card-text small">De basis voor webontwikkeling, gebruikt voor structuur en inhoud van webpagina's.</p>
+        <!-- Languages & frameworks -->
+        <div class="container mt-5">
+            <div class="row justify-content-center">
+                <div class="col-md-10">
+                    <div class="card bg-secondary shadow-lg border rounded-4">
+                        <div class="card-body text-center p-5 text-white">
+                            <h2 class="display-4 fw-bold mb-4 text-white" data-i18n="tech.title">Languages &amp; frameworks</h2>
+                            <div class="row g-4">
+                                <!-- HTML -->
+                                <div class="col-md-4">
+                                    <div class="card h-100 border shadow-sm rounded-4">
+                                        <div class="card-body text-center d-flex flex-column justify-content-center">
+                                            <img src="img/HTML5.png" alt="HTML5 logo" class="img-fluid mb-3 mx-auto tech-logo" width="640" height="640" loading="lazy">
+                                            <h3 class="h5 card-title">HTML5</h3>
+                                            <p class="card-text small" data-i18n="tech.html">The foundation of web development, used for the structure and content of web pages.</p>
+                                        </div>
+                                    </div>
                                 </div>
-                            </div>
-                        </div>
-                        <!-- CSS -->
-                        <div class="col-md-4">
-                            <div class="card h-100 border shadow-sm rounded-4">
-                                <div class="card-body text-center d-flex flex-column justify-content-center">
-                                    <img src="img/CSS3.png" alt="CSS3 Logo" class="img-fluid mb-3 mx-auto" style="height: 80px; width: auto; object-fit: contain;">
-                                    <h5 class="card-title">CSS3</h5>
-                                    <p class="card-text small">Styling en layout van webpagina's, zorgt voor visuele presentatie.</p>
+                                <!-- CSS -->
+                                <div class="col-md-4">
+                                    <div class="card h-100 border shadow-sm rounded-4">
+                                        <div class="card-body text-center d-flex flex-column justify-content-center">
+                                            <img src="img/CSS3.png" alt="CSS3 logo" class="img-fluid mb-3 mx-auto tech-logo" width="368" height="516" loading="lazy">
+                                            <h3 class="h5 card-title">CSS3</h3>
+                                            <p class="card-text small" data-i18n="tech.css">Styling and layout of web pages, takes care of the visual presentation.</p>
+                                        </div>
+                                    </div>
                                 </div>
-                            </div>
-                        </div>
-                        <!-- JavaScript -->
-                        <div class="col-md-4">
-                            <div class="card h-100 border shadow-sm rounded-4">
-                                <div class="card-body text-center d-flex flex-column justify-content-center">
-                                    <img src="img/javascript.png" alt="JavaScript Logo" class="img-fluid mb-3 mx-auto" style="height: 80px; width: auto; object-fit: contain;">
-                                    <h5 class="card-title">JavaScript</h5>
-                                    <p class="card-text small">Programmeertaal voor interactieve en dynamische webapplicaties.</p>
+                                <!-- JavaScript -->
+                                <div class="col-md-4">
+                                    <div class="card h-100 border shadow-sm rounded-4">
+                                        <div class="card-body text-center d-flex flex-column justify-content-center">
+                                            <img src="img/javascript.png" alt="JavaScript logo" class="img-fluid mb-3 mx-auto tech-logo" width="480" height="480" loading="lazy">
+                                            <h3 class="h5 card-title">JavaScript</h3>
+                                            <p class="card-text small" data-i18n="tech.js">Programming language for interactive and dynamic web applications.</p>
+                                        </div>
+                                    </div>
                                 </div>
-                            </div>
-                        </div>
-                        <!-- PHP -->
-                        <div class="col-md-4">
-                            <div class="card h-100 border shadow-sm rounded-4">
-                                <div class="card-body text-center d-flex flex-column justify-content-center">
-                                    <img src="img/PHP.png" alt="PHP Logo" class="img-fluid mb-3 mx-auto" style="height: 80px; width: auto; object-fit: contain;">
-                                    <h5 class="card-title">PHP</h5>
-                                    <p class="card-text small">Server-side scripting taal voor dynamische webapplicaties.</p>
+                                <!-- PHP -->
+                                <div class="col-md-4">
+                                    <div class="card h-100 border shadow-sm rounded-4">
+                                        <div class="card-body text-center d-flex flex-column justify-content-center">
+                                            <img src="img/PHP.png" alt="PHP logo" class="img-fluid mb-3 mx-auto tech-logo" width="800" height="432" loading="lazy">
+                                            <h3 class="h5 card-title">PHP</h3>
+                                            <p class="card-text small" data-i18n="tech.php">Server-side scripting language for dynamic web applications.</p>
+                                        </div>
+                                    </div>
                                 </div>
-                            </div>
-                        </div>
-                        <!-- Java -->
-                        <div class="col-md-4">
-                            <div class="card h-100 border shadow-sm rounded-4">
-                                <div class="card-body text-center d-flex flex-column justify-content-center">
-                                    <img src="img/java.png" alt="Java Logo" class="img-fluid mb-3 mx-auto" style="height: 80px; width: auto; object-fit: contain;">
-                                    <h5 class="card-title">Java</h5>
-                                    <p class="card-text small">Objectgeoriënteerde programmeertaal voor diverse toepassingen.</p>
+                                <!-- Java -->
+                                <div class="col-md-4">
+                                    <div class="card h-100 border shadow-sm rounded-4">
+                                        <div class="card-body text-center d-flex flex-column justify-content-center">
+                                            <img src="img/java.png" alt="Java logo" class="img-fluid mb-3 mx-auto tech-logo" width="800" height="1467" loading="lazy">
+                                            <h3 class="h5 card-title">Java</h3>
+                                            <p class="card-text small" data-i18n="tech.java">Object-oriented programming language for a wide range of applications.</p>
+                                        </div>
+                                    </div>
                                 </div>
-                            </div>
-                        </div>
-                        <!-- Bootstrap -->
-                        <div class="col-md-4">
-                            <div class="card h-100 border shadow-sm rounded-4">
-                                <div class="card-body text-center d-flex flex-column justify-content-center">
-                                    <img src="img/bootstrap5.png" alt="Bootstrap Logo" class="img-fluid mb-3 mx-auto" style="height: 80px; width: auto; object-fit: contain;">
-                                    <h5 class="card-title">Bootstrap</h5>
-                                    <p class="card-text small">Frontend framework voor responsive en moderne webdesign.</p>
+                                <!-- Bootstrap -->
+                                <div class="col-md-4">
+                                    <div class="card h-100 border shadow-sm rounded-4">
+                                        <div class="card-body text-center d-flex flex-column justify-content-center">
+                                            <img src="img/bootstrap5.png" alt="Bootstrap logo" class="img-fluid mb-3 mx-auto tech-logo" width="800" height="638" loading="lazy">
+                                            <h3 class="h5 card-title">Bootstrap</h3>
+                                            <p class="card-text small" data-i18n="tech.bootstrap">Front-end framework for responsive and modern web design.</p>
+                                        </div>
+                                    </div>
                                 </div>
-                            </div>
-                        </div>
-                        <!-- Symfony -->
-                        <div class="col-md-4">
-                            <div class="card h-100 border shadow-sm rounded-4">
-                                <div class="card-body text-center d-flex flex-column justify-content-center">
-                                    <img src="img/symfony.png" alt="Symfony Logo" class="img-fluid mb-3 mx-auto" style="height: 80px; width: auto; object-fit: contain;">
-                                    <h5 class="card-title">Symfony</h5>
-                                    <p class="card-text small">PHP framework voor robuuste en schaalbare webapplicaties.</p>
+                                <!-- Symfony -->
+                                <div class="col-md-4">
+                                    <div class="card h-100 border shadow-sm rounded-4">
+                                        <div class="card-body text-center d-flex flex-column justify-content-center">
+                                            <img src="img/symfony.png" alt="Symfony logo" class="img-fluid mb-3 mx-auto tech-logo" width="282" height="234" loading="lazy">
+                                            <h3 class="h5 card-title">Symfony</h3>
+                                            <p class="card-text small" data-i18n="tech.symfony">PHP framework for robust and scalable web applications.</p>
+                                        </div>
+                                    </div>
                                 </div>
-                            </div>
-                        </div>
-                        <!-- Next.js -->
-                        <div class="col-md-4">
-                            <div class="card h-100 border shadow-sm rounded-4">
-                                <div class="card-body text-center d-flex flex-column justify-content-center">
-                                    <img src="img/nextjs.png" alt="Next.js Logo" class="img-fluid mb-3 mx-auto" style="height: 80px; width: auto; object-fit: contain;">
-                                    <h5 class="card-title">Next.js</h5>
-                                    <p class="card-text small">React framework voor moderne, snelle en schaalbare webapplicaties.</p>
+                                <!-- Next.js -->
+                                <div class="col-md-4">
+                                    <div class="card h-100 border shadow-sm rounded-4">
+                                        <div class="card-body text-center d-flex flex-column justify-content-center">
+                                            <img src="img/nextjs.png" alt="Next.js logo" class="img-fluid mb-3 mx-auto tech-logo" width="200" height="148" loading="lazy">
+                                            <h3 class="h5 card-title">Next.js</h3>
+                                            <p class="card-text small" data-i18n="tech.next">React framework for modern, fast and scalable web applications.</p>
+                                        </div>
+                                    </div>
                                 </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-</div>
                             </div>
                         </div>
                     </div>
@@ -176,27 +184,27 @@
             </div>
         </div>
 
-        <!-- Stage Section -->
+        <!-- Internship -->
         <div class="container mt-5" id="stage">
             <div class="row justify-content-center">
                 <div class="col-md-10">
                     <div class="card bg-secondary shadow-lg border rounded-4">
                         <div class="card-body p-5 text-white">
-                            <h2 class="display-4 fw-bold mb-4 text-white text-center">Mijn Stage</h2>
+                            <h2 class="display-4 fw-bold mb-4 text-white text-center" data-i18n="stage.title">My internship</h2>
                             <div class="card bg-dark border rounded-4">
                                 <div class="card-body p-4 text-white">
                                     <div class="d-flex flex-wrap justify-content-between align-items-center mb-3 gap-2">
-                                        <h3 class="fw-bold mb-0 text-white"><i class="bi bi-briefcase me-2"></i>Stagiair Software Developer | Go-Trex</h3>
-                                        <span class="badge bg-primary fs-6">September 2026 – heden</span>
+                                        <h3 class="fw-bold mb-0 text-white"><i class="bi bi-briefcase me-2"></i><span data-i18n="stage.role">Software Developer Intern | Go-Trex</span></h3>
+                                        <span class="badge bg-primary fs-6" data-i18n="stage.period">September 2026 – present</span>
                                     </div>
-                                    <p class="fst-italic mb-3">Stage van 1.000 uur</p>
-                                    <h4 class="h5 fw-bold mb-2 text-white">Werkzaamheden:</h4>
+                                    <p class="fst-italic mb-3" data-i18n="stage.hours">1,000-hour internship</p>
+                                    <h4 class="h5 fw-bold mb-2 text-white" data-i18n="stage.tasks">Tasks:</h4>
                                     <ul class="fs-5 mb-0">
-                                        <li>Bestaande software onderhouden en verbeteren.</li>
-                                        <li>Bugs opsporen, analyseren en oplossen.</li>
-                                        <li>Software testen op functionaliteit en betrouwbaarheid.</li>
-                                        <li>Samenwerken met collega's aan softwaregerelateerde werkzaamheden.</li>
-                                        <li>Claude AI gebruiken ter ondersteuning van ontwikkelwerkzaamheden en efficiëntere werkprocessen.</li>
+                                        <li data-i18n="stage.task1">Maintaining and improving existing software.</li>
+                                        <li data-i18n="stage.task2">Finding, analysing and fixing bugs.</li>
+                                        <li data-i18n="stage.task3">Testing software for functionality and reliability.</li>
+                                        <li data-i18n="stage.task4">Working with colleagues on software-related tasks.</li>
+                                        <li data-i18n="stage.task5">Using Claude AI to support development work and make work processes more efficient.</li>
                                     </ul>
                                 </div>
                             </div>
@@ -206,33 +214,32 @@
             </div>
         </div>
 
-        <!-- Projects Section -->
+        <!-- Projects -->
         <div class="container mt-5" id="projects">
-            <div class="row  g-4 justify-content-center">
+            <div class="row g-4 justify-content-center">
                 <div class="col-md-8">
                     <div class="card bg-secondary shadow-lg border rounded-4">
                         <div class="card-body text-center p-5 text-white">
-                            <h2 class="display-4 fw-bold mb-3 text-white">Mijn Projecten</h2>
-                            <p class="lead text-white">Een overzicht van mijn ontwikkelde projecten en ervaringen</p>
+                            <h2 class="display-4 fw-bold mb-3 text-white" data-i18n="projects.title">My projects</h2>
+                            <p class="lead text-white" data-i18n="projects.subtitle">An overview of the projects I have built</p>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
 
-   
-        <!-- Projects Grid -->
+        <!-- Projects grid -->
         <div class="container mt-5">
             <div class="row g-4">
                 <!-- Project 1: Hoger Lager -->
                 <div class="col-md-6">
                     <div class="card bg-secondary h-100 border shadow-lg rounded-4">
-                        <img src="img/hoger-lager.png" class="card-img-top rounded-top-4" alt="Hoger Lager Project" style="height: 250px; object-fit: cover; width: 100%;">
+                        <img src="img/hoger-lager.png" class="card-img-top rounded-top-4 project-img" alt="Screenshot of the Hoger Lager game" data-i18n-alt="img.hogerlager" width="1362" height="628" loading="lazy">
                         <div class="card-body p-4 text-white">
                             <h3 class="card-title text-center mb-3 fw-bold text-white">Hoger Lager</h3>
-                            <p class="card-text mb-3 text-white">Een interactief spel waarbij spelers moeten raden of het volgende getal hoger of lager zal zijn dan het huidige getal.</p>
+                            <p class="card-text mb-3 text-white" data-i18n="project.hogerlager">An interactive game in which players guess whether the next number will be higher or lower than the current one.</p>
                             <div class="mb-3">
-                                <h4 class="h5 fw-bold mb-2 text-white">Gebruikte Programmeertalen:</h4>
+                                <h4 class="h5 fw-bold mb-2 text-white" data-i18n="projects.tech">Technologies used:</h4>
                                 <div class="d-flex flex-wrap gap-2">
                                     <span class="badge bg-primary">HTML</span>
                                     <span class="badge bg-primary">CSS</span>
@@ -240,8 +247,8 @@
                                 </div>
                             </div>
                             <div class="text-center">
-                                <a href="https://github.com/JasonBodde/Hoger-Lager" class="btn btn-primary" target="_blank">
-                                    <i class="bi bi-github me-2"></i>Bekijk op GitHub
+                                <a href="https://github.com/JasonBodde/Hoger-Lager" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+                                    <i class="bi bi-github me-2"></i><span data-i18n="projects.github">View on GitHub</span>
                                 </a>
                             </div>
                         </div>
@@ -251,12 +258,12 @@
                 <!-- Project 2: Whack a Mole -->
                 <div class="col-md-6">
                     <div class="card bg-secondary h-100 border shadow-lg rounded-4">
-                        <img src="img/wak.png" class="card-img-top rounded-top-4" alt="Whack a Mole Project" style="height: 250px; object-fit: cover; width: 100%;">
+                        <img src="img/wak.png" class="card-img-top rounded-top-4 project-img" alt="Screenshot of the Whack a Mole game" data-i18n-alt="img.wak" width="1461" height="861" loading="lazy">
                         <div class="card-body p-4 text-white">
                             <h3 class="card-title text-center mb-3 fw-bold text-white">Whack a Mole</h3>
-                            <p class="card-text mb-3 text-white">Een klassiek spel waarbij spelers zo snel mogelijk mollen moeten 'slaan' die uit hun holen komen.</p>
+                            <p class="card-text mb-3 text-white" data-i18n="project.wak">A classic game in which players have to 'whack' the moles popping out of their holes as fast as possible.</p>
                             <div class="mb-3">
-                                <h4 class="h5 fw-bold mb-2 text-white">Gebruikte Programmeertalen:</h4>
+                                <h4 class="h5 fw-bold mb-2 text-white" data-i18n="projects.tech">Technologies used:</h4>
                                 <div class="d-flex flex-wrap gap-2">
                                     <span class="badge bg-primary">HTML</span>
                                     <span class="badge bg-primary">CSS</span>
@@ -264,8 +271,8 @@
                                 </div>
                             </div>
                             <div class="text-center">
-                                <a href="https://github.com/JasonBodde/build-your-game" class="btn btn-primary" target="_blank">
-                                    <i class="bi bi-github me-2"></i>Bekijk op GitHub
+                                <a href="https://github.com/JasonBodde/build-your-game" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+                                    <i class="bi bi-github me-2"></i><span data-i18n="projects.github">View on GitHub</span>
                                 </a>
                             </div>
                         </div>
@@ -275,12 +282,12 @@
                 <!-- Project 3: Review your Experience -->
                 <div class="col-md-6">
                     <div class="card bg-secondary h-100 border shadow-lg rounded-4">
-                        <img src="img/review-your-experience.jpg" class="card-img-top rounded-top-4" alt="Review your Experience Project" style="height: 250px; object-fit: cover; width: 100%;">
+                        <img src="img/review-your-experience.jpg" class="card-img-top rounded-top-4 project-img" alt="Screenshot of the Review your Experience platform" data-i18n-alt="img.review" width="1178" height="842" loading="lazy">
                         <div class="card-body p-4 text-white">
                             <h3 class="card-title text-center mb-3 fw-bold text-white">Review your Experience</h3>
-                            <p class="card-text mb-3 text-white">Een platform waar gebruikers hun ervaringen kunnen delen en beoordelen.</p>
+                            <p class="card-text mb-3 text-white" data-i18n="project.review">A platform where users can share and rate their experiences.</p>
                             <div class="mb-3">
-                                <h4 class="h5 fw-bold mb-2 text-white">Gebruikte Programmeertalen:</h4>
+                                <h4 class="h5 fw-bold mb-2 text-white" data-i18n="projects.tech">Technologies used:</h4>
                                 <div class="d-flex flex-wrap gap-2">
                                     <span class="badge bg-primary">HTML</span>
                                     <span class="badge bg-primary">CSS</span>
@@ -289,8 +296,8 @@
                                 </div>
                             </div>
                             <div class="text-center">
-                                <a href="https://github.com/ROCMondriaanTIN/sd24-project-p03-review-your-experience-jasonsejla" class="btn btn-primary" target="_blank">
-                                    <i class="bi bi-github me-2"></i>Bekijk op GitHub
+                                <a href="https://github.com/ROCMondriaanTIN/sd24-project-p03-review-your-experience-jasonsejla" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+                                    <i class="bi bi-github me-2"></i><span data-i18n="projects.github">View on GitHub</span>
                                 </a>
                             </div>
                         </div>
@@ -300,102 +307,98 @@
                 <!-- Project 4: Java Maze -->
                 <div class="col-md-6">
                     <div class="card bg-secondary h-100 border shadow-lg rounded-4">
-                        <img src="img/maze.jpg" class="card-img-top rounded-top-4" alt="Java Maze Project" style="height: 250px; object-fit: cover; width: 100%;">
+                        <img src="img/maze.jpg" class="card-img-top rounded-top-4 project-img" alt="Screenshot of the Java Maze game" data-i18n-alt="img.maze" width="599" height="600" loading="lazy">
                         <div class="card-body p-4 text-white">
                             <h3 class="card-title text-center mb-3 fw-bold text-white">Java Maze</h3>
-                            <p class="card-text mb-3 text-white">Een interactief doolhof spel gemaakt in Java, waarbij spelers hun weg moeten vinden door een doolhof.</p>
+                            <p class="card-text mb-3 text-white" data-i18n="project.maze">An interactive maze game made in Java, in which players have to find their way through a maze.</p>
                             <div class="mb-3">
-                                <h4 class="h5 fw-bold mb-2 text-white">Gebruikte Programmeertalen:</h4>
+                                <h4 class="h5 fw-bold mb-2 text-white" data-i18n="projects.tech">Technologies used:</h4>
                                 <div class="d-flex flex-wrap gap-2">
                                     <span class="badge bg-primary">Java</span>
-                                    <span class="badge bg-primary">Object-Oriented Programming</span>
                                 </div>
                             </div>
                             <div class="text-center">
-                                <a href="https://github.com/JasonBodde/maze-java" class="btn btn-primary" target="_blank">
-                                    <i class="bi bi-github me-2"></i>Bekijk op GitHub
+                                <a href="https://github.com/JasonBodde/maze-java" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+                                    <i class="bi bi-github me-2"></i><span data-i18n="projects.github">View on GitHub</span>
                                 </a>
                             </div>
                         </div>
                     </div>
                 </div>
+
                 <div class="col-md-12">
                     <div class="card bg-secondary border shadow-lg rounded-4 text-center text-white">
                         <div class="card-body p-4">
-                            <h3 class="card-title fw-bold mb-3">Wil je alle projecten zien?</h3>
-                            <p class="card-text mb-4">
-                                Klik hieronder om naar mijn GitHub repository te gaan en al mijn projecten te bekijken.
-                            </p>
-                            <a href="https://github.com/JasonBodde" class="btn btn-primary btn-lg" target="_blank">
-                                <i class="bi bi-github me-2"></i>Bekijk mijn GitHub
+                            <h3 class="card-title fw-bold mb-3" data-i18n="projects.all.title">Want to see all my projects?</h3>
+                            <p class="card-text mb-4" data-i18n="projects.all.text">Click below to visit my GitHub profile and see all my projects.</p>
+                            <a href="https://github.com/JasonBodde" class="btn btn-primary btn-lg" target="_blank" rel="noopener noreferrer">
+                                <i class="bi bi-github me-2"></i><span data-i18n="projects.all.button">View my GitHub</span>
                             </a>
                         </div>
                     </div>
                 </div>
-                
             </div>
         </div>
 
-        <!-- Contact Section -->
-        <div class="bg-dark py-5" id="contact">
+        <!-- Contact -->
+        <div class="bg-dark py-5 mt-5" id="contact">
             <div class="container">
-                <h1 class="display-4 fw-bold mb-3 text-white text-center">Neem Contact Op</h1>
-                <p class="lead text-white text-center mb-5">Ik sta open voor nieuwe kansen en samenwerkingen</p>
+                <h2 class="display-4 fw-bold mb-3 text-white text-center" data-i18n="contact.title">Get in touch</h2>
+                <p class="lead text-white text-center mb-5" data-i18n="contact.subtitle">I'm open to new opportunities and collaborations</p>
             </div>
 
             <div class="container">
                 <div class="row g-4 justify-content-center">
-                    <!-- Contact Form Card -->
                     <div class="col-12 col-lg-10">
                         <div class="card bg-secondary border shadow-lg rounded-4">
                             <div class="card-body p-4 text-white text-center">
-                                <h3 class="card-title text-center mb-4 fw-bold text-white">Contact Informatie</h3>
-                                
+                                <h3 class="card-title text-center mb-4 fw-bold text-white" data-i18n="contact.info">Contact information</h3>
+
                                 <div class="row g-4 justify-content-center">
                                     <div class="col-md-6">
                                         <div class="d-flex flex-column align-items-center mb-4 text-white">
                                             <i class="bi bi-envelope-fill fs-4 mb-2 text-white"></i>
                                             <div class="text-white text-center">
-                                                <h5 class="mb-1 text-white">Email</h5>
-                                                <p class="mb-0 text-white">boddejason@gmail.com</p>
+                                                <h4 class="h5 mb-1 text-white" data-i18n="contact.email">Email</h4>
+                                                <a href="mailto:boddejason@gmail.com" class="text-decoration-none text-white">boddejason@gmail.com</a>
                                             </div>
                                         </div>
                                     </div>
-                                    
+
                                     <div class="col-md-6">
                                         <div class="d-flex flex-column align-items-center mb-4 text-white">
                                             <i class="bi bi-telephone-fill fs-4 mb-2 text-white"></i>
                                             <div class="text-white text-center">
-                                                <h5 class="mb-1 text-white">Telefoon</h5>
-                                                <p class="mb-0 text-white">+31 6 14832939</p>
+                                                <h4 class="h5 mb-1 text-white" data-i18n="contact.phone">Phone</h4>
+                                                <a href="tel:+31614832939" class="text-decoration-none text-white">+31 6 14832939</a>
                                             </div>
                                         </div>
                                     </div>
-                                    
+
                                     <div class="col-md-6">
                                         <div class="d-flex flex-column align-items-center mb-4 text-white">
                                             <i class="bi bi-github fs-4 mb-2 text-white"></i>
                                             <div class="text-white text-center">
-                                                <h5 class="mb-1 text-white">GitHub</h5>
-                                                <a href="https://github.com/JasonBodde" class="text-decoration-none text-white" target="_blank">github.com/JasonBodde</a>
+                                                <h4 class="h5 mb-1 text-white">GitHub</h4>
+                                                <a href="https://github.com/JasonBodde" class="text-decoration-none text-white" target="_blank" rel="noopener noreferrer">github.com/JasonBodde</a>
                                             </div>
                                         </div>
                                     </div>
-                                    
+
                                     <div class="col-md-6">
                                         <div class="d-flex flex-column align-items-center mb-4 text-white">
                                             <i class="bi bi-linkedin fs-4 mb-2 text-white"></i>
                                             <div class="text-white text-center">
-                                                <h5 class="mb-1 text-white">LinkedIn</h5>
-                                                <a href="https://www.linkedin.com/in/jason-bodde-735a56316/" class="text-decoration-none text-white" target="_blank">linkedin.com/in/jasonbodde</a>
+                                                <h4 class="h5 mb-1 text-white">LinkedIn</h4>
+                                                <a href="https://www.linkedin.com/in/jason-bodde-735a56316/" class="text-decoration-none text-white" target="_blank" rel="noopener noreferrer">linkedin.com/in/jasonbodde</a>
                                             </div>
                                         </div>
                                     </div>
                                 </div>
-                                
+
                                 <div class="text-center mt-4">
-                                    <a href="documenten/CV%20Jason%20Bodde.pdf" class="btn btn-dark btn-lg px-4 py-2 rounded-pill me-3">
-                                        <i class="bi bi-download me-2"></i>Download CV
+                                    <a href="documenten/CV%20Jason%20Bodde.pdf" class="btn btn-dark btn-lg px-4 py-2 rounded-pill" target="_blank" rel="noopener noreferrer">
+                                        <i class="bi bi-download me-2"></i><span data-i18n="contact.cv">Download CV</span>
                                     </a>
                                 </div>
                             </div>
@@ -405,62 +408,14 @@
             </div>
         </div>
     </main>
-    <footer class="bg-dark text-white text-center py-4 mt-5">
+
+    <footer class="bg-dark text-white text-center py-4">
         <div class="container">
-            <p class="mb-0">&copy; 2025 Made by Jason Bodde.</p>
+            <p class="mb-0">&copy; <span class="current-year">2026</span> <span data-i18n="footer.made">Made by Jason Bodde.</span></p>
         </div>
     </footer>
+
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"></script>
     <script src="javascript/main.js"></script>
 </body>
 </html>
-
-<!--Niet gebruikte code-->
-
-  <!-- Project 5: Budget Buddy (verplaatst)
-                <div class="col-md-6">
-                    <div class="card bg-secondary h-100 border shadow-lg rounded-4">
-                        <img src="img/budget-buddy.png" class="card-img-top rounded-top-4" alt="Budget Buddy Project" style="height: 250px; object-fit: cover; width: 100%;">
-                        <div class="card-body p-4 text-white">
-                            <h3 class="card-title text-center mb-3 fw-bold text-white">Budget Buddy</h3>
-                            <p class="card-text mb-3 text-white">Een persoonlijke budgetbeheer-app waarmee gebruikers inkomsten en uitgaven kunnen bijhouden, categorieën kunnen beheren en overzichtelijke maandelijkse rapporten kunnen bekijken.</p>
-                            <div class="mb-3">
-                                <h4 class="h5 fw-bold mb-2 text-white">Gebruikte technologieën:</h4>
-                                <div class="d-flex flex-wrap gap-2">
-                                    <span class="badge bg-primary">HTML</span>
-                                    <span class="badge bg-primary">Bootstrap</span>
-                                    <span class="badge bg-primary">Symfony</span>
-                                    <span class="badge bg-primary">MySQL</span>
-                                </div>
-                            </div>
-                            <div class="text-center">
-                                <a href="https://github.com/ROCMondriaanTIN/sd24-project-p05-budget-buddy-budget-cia" class="btn btn-primary" target="_blank">
-                                    <i class="bi bi-github me-2"></i>Bekijk op GitHub
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                 Project 6: Dashboard / extra Review (verplaatst)
-                <div class="col-md-6">
-                    <div class="card bg-secondary h-100 border shadow-lg rounded-4">
-                        <img src="img/review-your-experience.jpg" class="card-img-top rounded-top-4" alt="Review your Experience Project" style="height: 250px; object-fit: cover; width: 100%;">
-                        <div class="card-body p-4 text-white">
-                            <h3 class="card-title text-center mb-3 fw-bold text-white">Review your Experience</h3>
-                            <p class="card-text mb-3 text-white">Een platform waar gebruikers hun ervaringen kunnen delen en beoordelen.</p>
-                            <div class="mb-3">
-                                <h4 class="h5 fw-bold mb-2 text-white">Gebruikte Programmeertalen:</h4>
-                                <div class="d-flex flex-wrap gap-2">
-                                    <span class="badge bg-primary">HTML</span>
-                                    <span class="badge bg-primary">CSS</span>
-                                    <span class="badge bg-primary">JavaScript</span>
-                                    <span class="badge bg-primary">PHP</span>
-                                </div>
-                            </div>
-                            <div class="text-center">
-                                <a href="https://github.com/ROCMondriaanTIN/sd24-project-p03-review-your-experience-jasonsejla" class="btn btn-primary" target="_blank">
-                                    <i class="bi bi-github me-2"></i>Bekijk op GitHub
-                                </a>
-                            </div>
-                        </div> -->

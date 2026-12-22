@@ -1,25 +1,122 @@
+html {
+    scroll-behavior: smooth;
+}
+
 body {
-  font-family: 'Arial', sans-serif;
-  color: #ffffff;
-  background: linear-gradient(135deg, #1e1e2f, #2a2a3f);
-  margin: 0;
-  padding: 0;
+    font-family: 'Arial', sans-serif;
+    color: #ffffff;
+    background: linear-gradient(135deg, #1e1e2f, #2a2a3f);
+    margin: 0;
+    padding: 0;
 }
 
-/* JavaScript Animations and Notifications */
-@keyframes slideIn {
-    from {
-        transform: translateX(100%);
-        opacity: 0;
-    }
-    to {
-        transform: translateX(0);
-        opacity: 1;
+/* Anchor targets should not hide behind the top of the screen */
+[id] {
+    scroll-margin-top: 1rem;
+}
+
+/* ---------- Images ---------- */
+.profile-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.about-photo-col {
+    min-height: 400px;
+}
+
+@media (min-width: 768px) {
+    .about-photo-col {
+        min-height: 500px;
     }
 }
 
-.animate-in {
-    animation: fadeInUp 0.6s ease-out forwards;
+.project-img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.tech-logo {
+    width: auto;
+    height: 80px;
+    object-fit: contain;
+}
+
+/* ---------- Colour scheme swatch (portfolio.html) ---------- */
+.swatch-background {
+    background: linear-gradient(135deg, #1e1e2f, #2a2a3f);
+}
+
+/* ---------- Language switch ---------- */
+.lang-btn.active {
+    background-color: #ffffff;
+    color: #212529;
+}
+
+/* ---------- Timeline (about-me.html) ---------- */
+.timeline {
+    position: relative;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 13px;
+    top: 4px;
+    bottom: 4px;
+    width: 2px;
+    background: rgba(255, 255, 255, 0.35);
+}
+
+.timeline-item {
+    position: relative;
+    padding-left: 2.75rem;
+    padding-bottom: 1.75rem;
+}
+
+.timeline-item:last-child {
+    padding-bottom: 0;
+}
+
+.timeline-icon {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: #0d6efd;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+}
+
+.timeline-date {
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.75);
+}
+
+/* ---------- Animations ----------
+   Elements are only hidden when JavaScript runs (the "js" class is set in <head>),
+   so the content stays visible if the script fails to load. */
+html.js .card,
+html.js .about-me {
+    opacity: 0;
+    transform: translateY(30px);
+}
+
+html.js .card.animate-in,
+html.js .about-me.animate-in {
+    opacity: 1;
+    transform: none;
+    animation: fadeInUp 0.6s ease-out;
 }
 
 @keyframes fadeInUp {
@@ -33,60 +130,15 @@ body {
     }
 }
 
-.notification-content {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-}
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
 
-.notification-close {
-    background: none;
-    border: none;
-    color: inherit;
-    font-size: 20px;
-    cursor: pointer;
-    margin-left: 10px;
-    padding: 0;
-    line-height: 1;
-}
-
-.card, .about-me, .homepagina {
-    opacity: 0;
-    transform: translateY(30px);
-}
-
-.card.animate-in, .about-me.animate-in, .homepagina.animate-in {
-    opacity: 1;
-    transform: translateY(0);
-}
-
-/* Form Styling - White Background */
-.form-control {
-    background-color: #ffffff !important;
-    color: #333333 !important;
-    border: 1px solid #ced4da !important;
-}
-
-.form-control:focus {
-    background-color: #ffffff !important;
-    color: #333333 !important;
-    border-color: #6756c9 !important;
-    box-shadow: 0 0 0 0.2rem rgba(103, 86, 201, 0.25) !important;
-}
-
-.form-control::placeholder {
-    color: #6c757d !important;
-}
-
-/* Contact form specific styling */
-#contactForm .form-control {
-    background-color: #ffffff !important;
-    color: #333333 !important;
-}
-
-#contactForm .form-control:focus {
-    background-color: #ffffff !important;
-    color: #333333 !important;
-    border-color: #6756c9 !important;
-    box-shadow: 0 0 0 0.2rem rgba(103, 86, 201, 0.25) !important;
+    html.js .card,
+    html.js .about-me {
+        opacity: 1;
+        transform: none;
+        animation: none;
+    }
 }

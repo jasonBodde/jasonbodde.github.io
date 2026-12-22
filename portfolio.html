@@ -3,34 +3,45 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="meta.title.portfolio">Portfolio info | Jason Bodde</title>
+    <meta name="description" content="Information about Jason Bodde's portfolio website: how it was built, the colour scheme and the sitemap." data-i18n-content="meta.description.portfolio">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-     <link rel="stylesheet" href="css/style.css">
-    <title>Portfolio Website - Jason Bodde</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script>document.documentElement.classList.add('js');</script>
 </head>
-<body class="text-dark">
+<body>
     <header>
         <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
             <div class="container-fluid">
-                <a class="navbar-brand" href="index.html">Home</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <a class="navbar-brand" href="index.html" data-i18n="nav.home">Home</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation" data-i18n-aria-label="nav.toggle">
                     <span class="navbar-toggler-icon"></span>
                 </button>
                 <div class="collapse navbar-collapse" id="navbarNav">
-                    <ul class="navbar-nav ms-auto">
+                    <ul class="navbar-nav ms-auto align-items-lg-center">
                         <li class="nav-item">
-                            <a class="nav-link" href="about-me.html">About-me</a>
+                            <a class="nav-link" href="about-me.html" data-i18n="nav.about">About me</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="index.html#projects">Projects</a>
+                            <a class="nav-link" href="index.html#stage" data-i18n="nav.stage">Internship</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link active" href="portfolio.html">Portfolio Info</a>
+                            <a class="nav-link" href="index.html#projects" data-i18n="nav.projects">Projects</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="index.html#contact">Contact</a>
+                            <a class="nav-link active" href="portfolio.html" aria-current="page" data-i18n="nav.portfolio">Portfolio info</a>
                         </li>
-                       
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html#contact" data-i18n="nav.contact">Contact</a>
+                        </li>
+                        <li class="nav-item ms-lg-3 my-2 my-lg-0">
+                            <div class="btn-group btn-group-sm" role="group" aria-label="Language" data-i18n-aria-label="nav.language">
+                                <button type="button" class="btn btn-outline-light lang-btn" data-lang="en">EN</button>
+                                <button type="button" class="btn btn-outline-light lang-btn" data-lang="nl">NL</button>
+                            </div>
+                        </li>
                     </ul>
                 </div>
             </div>
@@ -38,69 +49,69 @@
     </header>
 
     <main class="container-fluid py-4">
-        <!-- Top Card -->
+        <!-- Top card -->
         <div class="container">
             <div class="row justify-content-center">
                 <div class="col-md-10">
                     <div class="card bg-secondary shadow-lg border rounded-4">
                         <div class="card-body text-center p-5 text-white">
-                            <h2 class="display-4 fw-bold mb-3 text-white">Portfolio Informatie</h2>
-                            <p class="lead text-white">Hier vind je de informatie over mijn portfolio werkstuk.</p>
+                            <h1 class="display-4 fw-bold mb-3 text-white" data-i18n="pf.title">Portfolio information</h1>
+                            <p class="lead text-white" data-i18n="pf.subtitle">Here you'll find information about my portfolio project.</p>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
 
-        <!-- Portfolio Information -->
         <div class="container mt-5">
             <div class="row g-4">
-                <!-- Website Description -->
+                <!-- About this website -->
                 <div class="col-md-6">
                     <div class="card bg-secondary h-100 border shadow-lg rounded-4">
                         <div class="card-body p-4 text-white">
-                            <h3 class="card-title text-center mb-4 fw-bold text-white">Over deze Website</h3>
-                            <p class="card-text text-white">Deze portfolio website heb ik gemaakt om mijn vaardigheden en projecten als software developer te tonen. De website is gebouwd met behulp van bootstrap, JavaScript, HTML en CSS. HTML wordt gebruikt voor de structuur waarin ook Bootstrap staart die ervoor zorgt dat de website responsive is en op elk apparaat kan worden gebruikt. JavaScript en CSS zorgen ervoor dat er animatie's te zien zijn bij het open van de website of pagina.</p>
+                            <h2 class="h3 card-title text-center mb-4 fw-bold text-white" data-i18n="pf.site.title">About this website</h2>
+                            <p class="card-text text-white" data-i18n="pf.site.text">I built this portfolio website to show my skills and projects as a software developer. It is made with HTML, CSS, JavaScript and Bootstrap. HTML provides the structure, and Bootstrap makes the website responsive so it works on every device. CSS and JavaScript add the animations you see when a page opens. The website is available in English and Dutch: it automatically follows the language of your browser, and you can switch with the EN/NL button in the menu.</p>
                             <div class="mt-4">
-                                <h4 class="h5 fw-bold mb-3 text-white">Kenmerken:</h4>
+                                <h3 class="h5 fw-bold mb-3 text-white" data-i18n="pf.features.title">Features:</h3>
                                 <ul class="list-unstyled">
-                                    <li class="mb-2 text-white"><i class="bi bi-check-circle-fill me-2 text-primary"></i>Responsive design voor alle schermformaten</li>
-                                    <li class="mb-2 text-white"><i class="bi bi-check-circle-fill me-2 text-primary"></i>Contactgetgevens voor communicatie</li>
-                                    <li class="mb-2 text-white"><i class="bi bi-check-circle-fill me-2 text-primary"></i><a href="documenten/CV%20Jason%20Bodde.pdf" class="text-white text-decoration-none">CV download mogelijkheid</a></li>
+                                    <li class="mb-2 text-white"><i class="bi bi-check-circle-fill me-2 text-primary"></i><span data-i18n="pf.feature1">Responsive design for all screen sizes</span></li>
+                                    <li class="mb-2 text-white"><i class="bi bi-check-circle-fill me-2 text-primary"></i><span data-i18n="pf.feature2">Contact details</span></li>
+                                    <li class="mb-2 text-white"><i class="bi bi-check-circle-fill me-2 text-primary"></i><a href="documenten/CV%20Jason%20Bodde.pdf" class="text-white" target="_blank" rel="noopener noreferrer" data-i18n="pf.feature3">CV download</a></li>
+                                    <li class="mb-2 text-white"><i class="bi bi-check-circle-fill me-2 text-primary"></i><span data-i18n="pf.feature4">Available in English and Dutch</span></li>
                                 </ul>
                             </div>
                         </div>
                     </div>
                 </div>
 
-                <!-- Color Scheme -->
+                <!-- Colour scheme -->
                 <div class="col-md-6">
                     <div class="card bg-secondary h-100 border shadow-lg rounded-4">
                         <div class="card-body p-4 text-white">
-                            <h3 class="card-title text-center mb-4 fw-bold text-white">Kleurenschema</h3>
+                            <h2 class="h3 card-title text-center mb-4 fw-bold text-white" data-i18n="pf.colors.title">Colour scheme</h2>
                             <div class="row g-3">
                                 <div class="col-6">
-                                    <div class="p-4 rounded" style="background: linear-gradient(135deg, #1e1e2f, #2a2a3f);">
-                                        <p class="text-white mb-0 fs-5">Hoofdachtergrond</p>
+                                    <div class="p-4 rounded swatch-background">
+                                        <p class="text-white mb-0 fs-5" data-i18n="pf.color1">Main background</p>
                                         <small class="text-white-50 fs-6">#1e1e2f - #2a2a3f</small>
                                     </div>
                                 </div>
                                 <div class="col-6">
                                     <div class="p-4 rounded bg-secondary border">
-                                        <p class="text-white mb-0 fs-5">Content Cards</p>
+                                        <p class="text-white mb-0 fs-5" data-i18n="pf.color2">Content cards</p>
                                         <small class="text-white-50 fs-6">#6c757d</small>
                                     </div>
                                 </div>
                                 <div class="col-6">
                                     <div class="p-4 rounded bg-primary">
-                                        <p class="text-white mb-0 fs-5">Knoppen</p>
+                                        <p class="text-white mb-0 fs-5" data-i18n="pf.color3">Buttons</p>
                                         <small class="text-white-50 fs-6">#0d6efd</small>
                                     </div>
                                 </div>
                                 <div class="col-6">
                                     <div class="p-4 rounded bg-white">
-                                        <p class="text-dark mb-0 fs-5">Tekst</p>
-                                        <small class="text-dark-50 fs-6">#ffffff</small>
+                                        <p class="text-dark mb-0 fs-5" data-i18n="pf.color4">Text</p>
+                                        <small class="text-secondary fs-6">#ffffff</small>
                                     </div>
                                 </div>
                             </div>
@@ -112,60 +123,43 @@
                 <div class="col-md-12">
                     <div class="card bg-secondary border shadow-lg rounded-4">
                         <div class="card-body p-4 text-white">
-                            <h3 class="card-title text-center mb-4 fw-bold text-white">Sitemap</h3>
+                            <h2 class="h3 card-title text-center mb-4 fw-bold text-white" data-i18n="pf.sitemap.title">Sitemap</h2>
                             <div class="row justify-content-center">
                                 <div class="col-md-8">
-                                    <div class="sitemap">
-                                        <ul class="list-unstyled">
-                                            <li class="mb-3 text-white">
-                                                <i class="bi bi-house-fill me-2 text-primary"></i>
-                                                <strong>Home (index.html)</strong>
-                                                <ul class="list-unstyled ms-4 mt-2">
-                                                    <li class="text-white">Profielkaart</li>
-                                                    <li class="text-white">Over Mij sectie</li>
-                                                    <li class="text-white">Programmeertalen overzicht</li>
-                                                    <li class="text-white">Projecten showcase</li>
-                                                    <li class="text-white">Contactgegevens</li>
-                                                </ul>
-                                            </li>
-                                            <li class="mb-3 text-white">
-                                                <i class="bi bi-person-fill me-2 text-primary"></i>
-                                                <strong>About Me (about-me.html)</strong>
-                                                <ul class="list-unstyled ms-4 mt-2">
-                                                    <li class="text-white">Wie Ben Ik?</li>
-                                                    <li class="text-white">Mijn Vaardigheden</li>
-                                                    <li class="text-white">Extra Informatie</li>
-                                                </ul>
-                                            </li>
-                                            <li class="mb-3 text-white">
-                                                <i class="bi bi-code-square me-2 text-primary"></i>
-                                                <strong>Projects (project.html)</strong>
-                                                <ul class="list-unstyled ms-4 mt-2">
-                                                    <li class="text-white">Hoger Lager</li>
-                                                    <li class="text-white">Whack a Mole</li>
-                                                    <li class="text-white">Review your Experience</li>
-                                                    <li class="text-white">Java Maze</li>
-                                                </ul>
-                                            </li>
-                                            <li class="mb-3 text-white">
-                                                <i class="bi bi-envelope-fill me-2 text-primary"></i>
-                                                <strong>Contact (contact.html)</strong>
-                                                <ul class="list-unstyled ms-4 mt-2">
-                                                    <li class="text-white">Contactgegevens</li>
-                                                    <li class="text-white">CV Download</li>
-                                                </ul>
-                                            </li>
-                                            <li class="text-white">
-                                                <i class="bi bi-info-circle-fill me-2 text-primary"></i>
-                                                <strong>Portfolio Info (portfolio.html)</strong>
-                                                <ul class="list-unstyled ms-4 mt-2">
-                                                    <li class="text-white">Website informatie</li>
-                                                    <li class="text-white">Kleurenschema</li>
-                                                    <li class="text-white">Sitemap</li>
-                                                </ul>
-                                            </li>
-                                        </ul>
-                                    </div>
+                                    <ul class="list-unstyled sitemap">
+                                        <li class="mb-3 text-white">
+                                            <i class="bi bi-house-fill me-2 text-primary"></i>
+                                            <a href="index.html" class="text-white fw-bold">Home (index.html)</a>
+                                            <ul class="list-unstyled ms-4 mt-2">
+                                                <li data-i18n="sm.home1">Introduction</li>
+                                                <li data-i18n="sm.home2">About me (short)</li>
+                                                <li data-i18n="sm.home3">Languages &amp; frameworks</li>
+                                                <li><a href="index.html#stage" class="text-white" data-i18n="sm.home4">My internship</a></li>
+                                                <li><a href="index.html#projects" class="text-white" data-i18n="sm.home5">Projects: Hoger Lager, Whack a Mole, Review your Experience, Java Maze</a></li>
+                                                <li><a href="index.html#contact" class="text-white" data-i18n="sm.home6">Contact details and CV download</a></li>
+                                            </ul>
+                                        </li>
+                                        <li class="mb-3 text-white">
+                                            <i class="bi bi-person-fill me-2 text-primary"></i>
+                                            <a href="about-me.html" class="text-white fw-bold" data-i18n="sm.about">About me (about-me.html)</a>
+                                            <ul class="list-unstyled ms-4 mt-2">
+                                                <li data-i18n="sm.about1">Who am I?</li>
+                                                <li data-i18n="sm.about2">What kind of person am I?</li>
+                                                <li data-i18n="sm.about3">My skills</li>
+                                                <li data-i18n="sm.about4">Interests and goals</li>
+                                                <li data-i18n="sm.about5">Experience &amp; education</li>
+                                            </ul>
+                                        </li>
+                                        <li class="text-white">
+                                            <i class="bi bi-info-circle-fill me-2 text-primary"></i>
+                                            <a href="portfolio.html" class="text-white fw-bold" data-i18n="sm.portfolio">Portfolio info (portfolio.html)</a>
+                                            <ul class="list-unstyled ms-4 mt-2">
+                                                <li data-i18n="sm.pf1">About this website</li>
+                                                <li data-i18n="sm.pf2">Colour scheme</li>
+                                                <li data-i18n="sm.pf3">Sitemap</li>
+                                            </ul>
+                                        </li>
+                                    </ul>
                                 </div>
                             </div>
                         </div>
@@ -177,11 +171,11 @@
 
     <footer class="bg-dark text-white text-center py-4 mt-5">
         <div class="container">
-            <p class="mb-0">&copy; 2025 Made by Jason Bodde.</p>
+            <p class="mb-0">&copy; <span class="current-year">2026</span> <span data-i18n="footer.made">Made by Jason Bodde.</span></p>
         </div>
     </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"></script>
     <script src="javascript/main.js"></script>
 </body>
-</html> 
+</html>
