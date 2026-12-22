@@ -1,4 +1,4 @@
-// Portfolio website: language switch (NL/EN), footer year and scroll animations.
+// Portfolio website: language switch (NL/EN), footer year, mobile menu and scroll animations.
 (function () {
     'use strict';
 
@@ -135,8 +135,25 @@
         });
     }
 
+    // ---------- Mobile menu ----------
+    // Close the collapsed menu after a link is clicked, so the page is visible again.
+    function initMenu() {
+        const menu = document.getElementById('navbarNav');
+        if (!menu || !window.bootstrap) {
+            return;
+        }
+        menu.querySelectorAll('.nav-link').forEach(function (link) {
+            link.addEventListener('click', function () {
+                if (menu.classList.contains('show')) {
+                    window.bootstrap.Collapse.getOrCreateInstance(menu).hide();
+                }
+            });
+        });
+    }
+
     function init() {
         initYear();
+        initMenu();
         initLanguage();
         initAnimations();
     }

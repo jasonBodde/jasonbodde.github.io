@@ -1,18 +1,208 @@
+/* ---------- Colour palette ----------
+   All colours of the site live in this block. To switch palettes, replace the
+   values in :root with one of the saved palettes below.
+   Every text colour has a contrast of at least 4.5:1 on its background. */
+:root {
+    /* Palette C: dark + violet (in use) */
+    --bg: #0e0c16;               /* page, menu bar, footer */
+    --surface: #1e1b2e;          /* cards */
+    --surface-2: #16131f;        /* panels inside a card, contact band */
+    --border: #2e2a45;           /* borders and dividers */
+    --accent: #7c3aed;           /* buttons, badges */
+    --accent-rgb: 124, 58, 237;  /* same as --accent, as r, g, b */
+    --accent-hover: #6d28d9;     /* button under the mouse */
+    --on-accent: #ffffff;        /* text on accent */
+    --accent-text: #a78bfa;      /* icons, role line, links */
+    --accent-text-rgb: 167, 139, 250;
+    --link-hover: #c4b5fd;       /* link under the mouse */
+    --text: #f5f3ff;             /* headings and body text */
+    --muted: #a5a3b8;            /* descriptions, dates */
+    --tile: #f5f3ff;             /* light tiles behind the technology logos */
+    --on-tile: #1e1b2e;          /* text on those tiles */
+
+    /* Let Bootstrap use the same colours (no need to change these) */
+    --bs-primary: var(--accent);
+    --bs-primary-rgb: var(--accent-rgb);
+    --bs-border-color: var(--border);
+    --bs-link-color: var(--accent-text);
+    --bs-link-color-rgb: var(--accent-text-rgb);
+    --bs-link-hover-color: var(--link-hover);
+}
+
+/* Saved palettes (not in use). Copy one into :root above to use it.
+
+   Palette A: night blue + teal
+    --bg: #0b1120;
+    --surface: #1e293b;
+    --surface-2: #111a2e;
+    --border: #334155;
+    --accent: #14b8a6;
+    --accent-rgb: 20, 184, 166;
+    --accent-hover: #2dd4bf;
+    --on-accent: #0f172a;
+    --accent-text: #2dd4bf;
+    --accent-text-rgb: 45, 212, 191;
+    --link-hover: #5eead4;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --tile: #f1f5f9;
+    --on-tile: #1e293b;
+
+   Palette B: dark + blue
+    --bg: #0b0f19;
+    --surface: #1f2937;
+    --surface-2: #141b26;
+    --border: #374151;
+    --accent: #2563eb;
+    --accent-rgb: 37, 99, 235;
+    --accent-hover: #1d4ed8;
+    --on-accent: #ffffff;
+    --accent-text: #60a5fa;
+    --accent-text-rgb: 96, 165, 250;
+    --link-hover: #93c5fd;
+    --text: #f9fafb;
+    --muted: #9ca3af;
+    --tile: #f9fafb;
+    --on-tile: #1f2937;
+
+   When switching palettes, also update the hex codes shown as text in the
+   colour scheme section of portfolio.html.
+*/
+
 html {
     scroll-behavior: smooth;
 }
 
 body {
     font-family: 'Arial', sans-serif;
-    color: #ffffff;
-    background: linear-gradient(135deg, #1e1e2f, #2a2a3f);
+    color: var(--text);
+    background: var(--bg);
     margin: 0;
     padding: 0;
 }
 
-/* Anchor targets should not hide behind the top of the screen */
+/* Anchor targets should not hide behind the sticky menu bar */
 [id] {
-    scroll-margin-top: 1rem;
+    scroll-margin-top: 80px;
+}
+
+/* ---------- Surfaces ---------- */
+.surface {
+    background-color: var(--surface) !important;
+    color: var(--text);
+}
+
+.surface-2 {
+    background-color: var(--surface-2) !important;
+    color: var(--text);
+}
+
+.list-group-item.surface {
+    border-color: var(--border);
+}
+
+hr {
+    border-color: var(--border);
+    opacity: 1;
+}
+
+.text-white {
+    color: var(--text) !important;
+}
+
+.site-nav {
+    background-color: var(--bg);
+    border-bottom: 1px solid var(--border);
+}
+
+.site-footer {
+    background-color: var(--bg);
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+}
+
+.contact-band {
+    background-color: var(--surface-2);
+    border-top: 1px solid var(--border);
+}
+
+/* ---------- Accent colour on Bootstrap components ---------- */
+.btn-primary {
+    --bs-btn-color: var(--on-accent);
+    --bs-btn-bg: var(--accent);
+    --bs-btn-border-color: var(--accent);
+    --bs-btn-hover-color: var(--on-accent);
+    --bs-btn-hover-bg: var(--accent-hover);
+    --bs-btn-hover-border-color: var(--accent-hover);
+    --bs-btn-active-color: var(--on-accent);
+    --bs-btn-active-bg: var(--accent-hover);
+    --bs-btn-active-border-color: var(--accent-hover);
+    --bs-btn-focus-shadow-rgb: var(--accent-rgb);
+    font-weight: 600;
+}
+
+.btn-accent-outline {
+    --bs-btn-color: var(--accent-text);
+    --bs-btn-border-color: var(--accent-text);
+    --bs-btn-hover-color: var(--on-accent);
+    --bs-btn-hover-bg: var(--accent-hover);
+    --bs-btn-hover-border-color: var(--accent-hover);
+    --bs-btn-active-color: var(--on-accent);
+    --bs-btn-active-bg: var(--accent-hover);
+    --bs-btn-active-border-color: var(--accent-hover);
+    --bs-btn-focus-shadow-rgb: var(--accent-rgb);
+    font-weight: 600;
+}
+
+.badge.bg-primary {
+    background-color: var(--accent) !important;
+    color: var(--on-accent);
+}
+
+.text-primary {
+    color: var(--accent-text) !important;
+}
+
+.btn-outline-light {
+    --bs-btn-color: var(--muted);
+    --bs-btn-border-color: var(--border);
+    --bs-btn-hover-color: var(--text);
+    --bs-btn-hover-bg: var(--surface);
+    --bs-btn-hover-border-color: var(--border);
+}
+
+/* ---------- Homepage intro ---------- */
+.hero {
+    padding: 5rem 0 3rem;
+}
+
+.hero-role {
+    color: var(--accent-text);
+}
+
+.hero-text {
+    color: var(--muted);
+    max-width: 640px;
+}
+
+/* ---------- Cards ---------- */
+.tech-tile {
+    background-color: var(--tile);
+    color: var(--on-tile);
+}
+
+.project-card .card-text {
+    color: var(--muted) !important;
+}
+
+.project-card {
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+html .card.project-card:hover,
+html.js .card.project-card.animate-in:hover {
+    transform: translateY(-4px);
+    border-color: var(--accent) !important;
 }
 
 /* ---------- Images ---------- */
@@ -45,14 +235,28 @@ body {
 }
 
 /* ---------- Colour scheme swatch (portfolio.html) ---------- */
-.swatch-background {
-    background: linear-gradient(135deg, #1e1e2f, #2a2a3f);
+.swatch {
+    border: 1px solid var(--border);
+    color: var(--text);
 }
+
+.swatch-hex {
+    font-family: monospace;
+    opacity: 0.85;
+}
+
+.swatch-background { background: var(--bg); }
+.swatch-surface { background: var(--surface); }
+.swatch-surface-2 { background: var(--surface-2); }
+.swatch-accent { background: var(--accent); color: var(--on-accent); }
+.swatch-text { background: var(--text); color: var(--bg); }
+.swatch-muted { background: var(--muted); color: var(--bg); }
 
 /* ---------- Language switch ---------- */
 .lang-btn.active {
-    background-color: #ffffff;
-    color: #212529;
+    background-color: var(--accent);
+    border-color: var(--accent);
+    color: var(--on-accent);
 }
 
 /* ---------- Timeline (about-me.html) ---------- */
@@ -70,7 +274,7 @@ body {
     top: 4px;
     bottom: 4px;
     width: 2px;
-    background: rgba(255, 255, 255, 0.35);
+    background: var(--border);
 }
 
 .timeline-item {
@@ -90,8 +294,8 @@ body {
     width: 28px;
     height: 28px;
     border-radius: 50%;
-    background: #0d6efd;
-    color: #ffffff;
+    background: var(--accent);
+    color: var(--on-accent);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -100,7 +304,7 @@ body {
 
 .timeline-date {
     font-style: italic;
-    color: rgba(255, 255, 255, 0.75);
+    color: var(--muted);
 }
 
 /* ---------- Animations ----------
@@ -140,5 +344,10 @@ html.js .about-me.animate-in {
         opacity: 1;
         transform: none;
         animation: none;
+    }
+
+    html .card.project-card:hover,
+    html.js .card.project-card.animate-in:hover {
+        transform: none;
     }
 }

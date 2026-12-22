@@ -12,8 +12,8 @@
     <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
-    <header>
-        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <header class="sticky-top">
+        <nav class="navbar navbar-expand-lg navbar-dark site-nav">
             <div class="container-fluid">
                 <a class="navbar-brand" href="index.html" data-i18n="nav.home">Home</a>
                 <div class="btn-group btn-group-sm ms-auto me-2 me-lg-0 ms-lg-3 order-lg-last" role="group" aria-label="Taal" data-i18n-aria-label="nav.language">
@@ -51,7 +51,7 @@
         <div class="container">
             <div class="row justify-content-center">
                 <div class="col-md-10">
-                    <div class="card bg-secondary shadow-lg border rounded-4">
+                    <div class="card surface shadow-lg border rounded-4">
                         <div class="card-body text-center p-5 text-white">
                             <h1 class="display-4 fw-bold mb-3 text-white" data-i18n="pf.title">Portfolio-informatie</h1>
                             <p class="lead text-white" data-i18n="pf.subtitle">Hier vind je informatie over mijn portfoliowerkstuk.</p>
@@ -65,7 +65,7 @@
             <div class="row g-4">
                 <!-- About this website -->
                 <div class="col-md-6">
-                    <div class="card bg-secondary h-100 border shadow-lg rounded-4">
+                    <div class="card surface h-100 border shadow-lg rounded-4">
                         <div class="card-body p-4 text-white">
                             <h2 class="h3 card-title text-center mb-4 fw-bold text-white" data-i18n="pf.site.title">Over deze website</h2>
                             <p class="card-text text-white" data-i18n="pf.site.text">Deze portfoliowebsite heb ik gemaakt om mijn vaardigheden en projecten als software developer te laten zien. De website is gebouwd met HTML, CSS, JavaScript en Bootstrap. HTML zorgt voor de structuur en Bootstrap zorgt ervoor dat de website responsive is en op elk apparaat werkt. CSS en JavaScript zorgen voor de animaties die je ziet bij het openen van een pagina. De website staat standaard in het Nederlands. Met de NL/EN-knop bovenaan de pagina kun je naar het Engels wisselen.</p>
@@ -84,32 +84,44 @@
 
                 <!-- Colour scheme -->
                 <div class="col-md-6">
-                    <div class="card bg-secondary h-100 border shadow-lg rounded-4">
+                    <div class="card surface h-100 border shadow-lg rounded-4">
                         <div class="card-body p-4 text-white">
                             <h2 class="h3 card-title text-center mb-4 fw-bold text-white" data-i18n="pf.colors.title">Kleurenschema</h2>
                             <div class="row g-3">
                                 <div class="col-6">
-                                    <div class="p-4 rounded swatch-background">
-                                        <p class="text-white mb-0 fs-5" data-i18n="pf.color1">Hoofdachtergrond</p>
-                                        <small class="text-white-50 fs-6">#1e1e2f - #2a2a3f</small>
+                                    <div class="p-3 rounded swatch swatch-background">
+                                        <p class="mb-0 fs-5" data-i18n="pf.color1">Achtergrond</p>
+                                        <small class="swatch-hex">#0e0c16</small>
                                     </div>
                                 </div>
                                 <div class="col-6">
-                                    <div class="p-4 rounded bg-secondary border">
-                                        <p class="text-white mb-0 fs-5" data-i18n="pf.color2">Contentkaarten</p>
-                                        <small class="text-white-50 fs-6">#6c757d</small>
+                                    <div class="p-3 rounded swatch swatch-surface">
+                                        <p class="mb-0 fs-5" data-i18n="pf.color2">Kaarten</p>
+                                        <small class="swatch-hex">#1e1b2e</small>
                                     </div>
                                 </div>
                                 <div class="col-6">
-                                    <div class="p-4 rounded bg-primary">
-                                        <p class="text-white mb-0 fs-5" data-i18n="pf.color3">Knoppen</p>
-                                        <small class="text-white-50 fs-6">#0d6efd</small>
+                                    <div class="p-3 rounded swatch swatch-surface-2">
+                                        <p class="mb-0 fs-5" data-i18n="pf.color5">Binnenvlakken</p>
+                                        <small class="swatch-hex">#16131f</small>
                                     </div>
                                 </div>
                                 <div class="col-6">
-                                    <div class="p-4 rounded bg-white">
-                                        <p class="text-dark mb-0 fs-5" data-i18n="pf.color4">Tekst</p>
-                                        <small class="text-secondary fs-6">#ffffff</small>
+                                    <div class="p-3 rounded swatch swatch-accent">
+                                        <p class="mb-0 fs-5" data-i18n="pf.color3">Knoppen en accenten</p>
+                                        <small class="swatch-hex">#7c3aed</small>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="p-3 rounded swatch swatch-text">
+                                        <p class="mb-0 fs-5" data-i18n="pf.color4">Tekst</p>
+                                        <small class="swatch-hex">#f5f3ff</small>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="p-3 rounded swatch swatch-muted">
+                                        <p class="mb-0 fs-5" data-i18n="pf.color6">Gedempte tekst</p>
+                                        <small class="swatch-hex">#a5a3b8</small>
                                     </div>
                                 </div>
                             </div>
@@ -119,7 +131,7 @@
 
                 <!-- Sitemap -->
                 <div class="col-md-12">
-                    <div class="card bg-secondary border shadow-lg rounded-4">
+                    <div class="card surface border shadow-lg rounded-4">
                         <div class="card-body p-4 text-white">
                             <h2 class="h3 card-title text-center mb-4 fw-bold text-white" data-i18n="pf.sitemap.title">Sitemap</h2>
                             <div class="row justify-content-center">
@@ -167,7 +179,7 @@
         </div>
     </main>
 
-    <footer class="bg-dark text-white text-center py-4 mt-5">
+    <footer class="site-footer text-center py-4 mt-5">
         <div class="container">
             <p class="mb-0">&copy; <span class="current-year">2026</span> <span data-i18n="footer.made">Gemaakt door Jason Bodde.</span></p>
         </div>
