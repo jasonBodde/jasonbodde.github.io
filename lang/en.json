@@ -34,6 +34,8 @@
     "tech.bootstrap": "Front-end framework for responsive and modern web design.",
     "tech.symfony": "PHP framework for robust and scalable web applications.",
     "tech.next": "React framework for modern, fast and scalable web applications.",
+    "tech.laravel": "PHP framework for building web applications quickly and in a well-structured way.",
+    "tech.playwright": "Framework for automatically testing web applications in real browsers.",
     "stage.title": "My internship",
     "stage.role": "Software Developer Intern | Go-Trex",
     "stage.period": "September 2026 – present",
