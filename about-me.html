@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="nl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title data-i18n="meta.title.about">About me | Jason Bodde</title>
-    <meta name="description" content="Get to know Jason Bodde: hobbies, skills, work experience, education and goals." data-i18n-content="meta.description.about">
+    <title data-i18n="meta.title.about">Over mij | Jason Bodde</title>
+    <meta name="description" content="Leer Jason Bodde kennen: hobby&#x27;s, vaardigheden, werkervaring, opleiding en doelen." data-i18n-content="meta.description.about">
     <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
@@ -16,31 +16,29 @@
         <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
             <div class="container-fluid">
                 <a class="navbar-brand" href="index.html" data-i18n="nav.home">Home</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation" data-i18n-aria-label="nav.toggle">
+                <div class="btn-group btn-group-sm ms-auto me-2 me-lg-0 ms-lg-3 order-lg-last" role="group" aria-label="Taal" data-i18n-aria-label="nav.language">
+                    <button type="button" class="btn btn-outline-light lang-btn" data-lang="nl">NL</button>
+                    <button type="button" class="btn btn-outline-light lang-btn" data-lang="en">EN</button>
+                </div>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Menu openen of sluiten" data-i18n-aria-label="nav.toggle">
                     <span class="navbar-toggler-icon"></span>
                 </button>
                 <div class="collapse navbar-collapse" id="navbarNav">
                     <ul class="navbar-nav ms-auto align-items-lg-center">
                         <li class="nav-item">
-                            <a class="nav-link active" href="about-me.html" aria-current="page" data-i18n="nav.about">About me</a>
+                            <a class="nav-link active" href="about-me.html" aria-current="page" data-i18n="nav.about">Over mij</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="index.html#stage" data-i18n="nav.stage">Internship</a>
+                            <a class="nav-link" href="index.html#stage" data-i18n="nav.stage">Stage</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="index.html#projects" data-i18n="nav.projects">Projects</a>
+                            <a class="nav-link" href="index.html#projects" data-i18n="nav.projects">Projecten</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="portfolio.html" data-i18n="nav.portfolio">Portfolio info</a>
+                            <a class="nav-link" href="portfolio.html" data-i18n="nav.portfolio">Portfolio-info</a>
                         </li>
                         <li class="nav-item">
                             <a class="nav-link" href="index.html#contact" data-i18n="nav.contact">Contact</a>
-                        </li>
-                        <li class="nav-item ms-lg-3 my-2 my-lg-0">
-                            <div class="btn-group btn-group-sm" role="group" aria-label="Language" data-i18n-aria-label="nav.language">
-                                <button type="button" class="btn btn-outline-light lang-btn" data-lang="en">EN</button>
-                                <button type="button" class="btn btn-outline-light lang-btn" data-lang="nl">NL</button>
-                            </div>
                         </li>
                     </ul>
                 </div>
@@ -55,7 +53,7 @@
                 <div class="col-md-10">
                     <div class="card bg-secondary shadow-lg border rounded-4">
                         <div class="card-body text-center p-5 text-white">
-                            <h1 class="display-4 fw-bold mb-3 text-white" data-i18n="about.title">About me</h1>
+                            <h1 class="display-4 fw-bold mb-3 text-white" data-i18n="about.title">Over mij</h1>
                         </div>
                     </div>
                 </div>
@@ -71,15 +69,15 @@
                             <!-- Profile photo (temporarily hidden). To show it again: uncomment this block
                                  and change the text column below from col-12 back to col-md-8.
                             <div class="col-md-4 about-photo-col">
-                                <img src="img/portfolio_foto4.jpg" class="w-100 h-100 profile-photo" alt="Photo of Jason Bodde" data-i18n-alt="img.profile" width="1500" height="2000">
+                                <img src="img/portfolio_foto4.jpg" class="w-100 h-100 profile-photo" alt="Foto van Jason Bodde" data-i18n-alt="img.profile" width="1500" height="2000">
                             </div>
                             -->
                             <div class="col-12">
                                 <div class="card-body p-5 text-white">
-                                    <h2 class="card-title text-center mb-4 fw-bold text-white display-5" data-i18n="about.who.title">Who am I?</h2>
-                                    <p class="card-text fs-4 text-white" data-i18n="about.who.text">Hi, my name is Jason Bodde. In my free time I do strength training six times a week and I go running regularly. I love being active and spending time outdoors, especially when the sun is out, and I really enjoy a walk through the park. I also like listening to music, and I'm a big fan of manga and manhwa: I can lose myself in their stories for hours.</p>
-                                    <h2 class="card-title text-center mt-5 mb-4 fw-bold text-white display-5" data-i18n="about.person.title">What kind of person am I?</h2>
-                                    <p class="card-text fs-4 text-white" data-i18n="about.person.text">I'm a hard worker and an organised person who is always on time and works accurately. I aim to carry out my tasks with precision and attention to detail, and I place great value on meeting deadlines. My structured approach helps me complete complex projects efficiently and deliver high-quality results.</p>
+                                    <h2 class="card-title text-center mb-4 fw-bold text-white display-5" data-i18n="about.who.title">Wie ben ik?</h2>
+                                    <p class="card-text fs-4 text-white" data-i18n="about.who.text">Hallo, mijn naam is Jason Bodde. In mijn vrije tijd doe ik zes keer per week aan krachttraining en ga ik regelmatig hardlopen. Ik vind het fijn om te bewegen en buiten te zijn in de zon, en ik vind het heerlijk om door het park te wandelen. Daarnaast luister ik graag naar muziek en ben ik een grote fan van manga's en manhwa's, waar ik me urenlang in de verhalen kan verdiepen.</p>
+                                    <h2 class="card-title text-center mt-5 mb-4 fw-bold text-white display-5" data-i18n="about.person.title">Wat voor persoon ben ik?</h2>
+                                    <p class="card-text fs-4 text-white" data-i18n="about.person.text">Ik ben een harde werker en een georganiseerd persoon die altijd op tijd en nauwkeurig werkt. Ik streef ernaar om mijn taken met precisie en aandacht voor detail uit te voeren, en ik hecht veel waarde aan het halen van deadlines. Mijn gestructureerde aanpak helpt mij om complexe projecten efficiënt af te ronden en kwalitatief goede resultaten te leveren.</p>
                                 </div>
                             </div>
                         </div>
@@ -93,17 +91,17 @@
                 <div class="col-md-6">
                     <div class="card bg-secondary h-100 border shadow-lg rounded-4">
                         <div class="card-body p-4 text-white">
-                            <h2 class="h3 card-title text-center mb-4 fw-bold text-white" data-i18n="about.skills.title">My skills</h2>
+                            <h2 class="h3 card-title text-center mb-4 fw-bold text-white" data-i18n="about.skills.title">Mijn vaardigheden</h2>
                             <ul class="list-group list-group-flush">
-                                <li class="list-group-item bg-secondary text-white" data-i18n="about.skill1">Working independently</li>
-                                <li class="list-group-item bg-secondary text-white" data-i18n="about.skill2">Problem-solving thinking</li>
-                                <li class="list-group-item bg-secondary text-white" data-i18n="about.skill3">Good at working in a team</li>
-                                <li class="list-group-item bg-secondary text-white" data-i18n="about.skill4">Communicates clearly</li>
-                                <li class="list-group-item bg-secondary text-white" data-i18n="about.skill5">Accurate and organised</li>
-                                <li class="list-group-item bg-secondary text-white" data-i18n="about.skill6">Flexible</li>
-                                <li class="list-group-item bg-secondary text-white" data-i18n="about.skill7">Calm and able to handle stress</li>
-                                <li class="list-group-item bg-secondary text-white" data-i18n="about.skill8">Hard-working</li>
-                                <li class="list-group-item bg-secondary text-white" data-i18n="about.skill9">Eager to learn and open to new programming languages</li>
+                                <li class="list-group-item bg-secondary text-white" data-i18n="about.skill1">Zelfstandig werken</li>
+                                <li class="list-group-item bg-secondary text-white" data-i18n="about.skill2">Probleemoplossend denken</li>
+                                <li class="list-group-item bg-secondary text-white" data-i18n="about.skill3">Goed in samenwerken</li>
+                                <li class="list-group-item bg-secondary text-white" data-i18n="about.skill4">Communiceert duidelijk</li>
+                                <li class="list-group-item bg-secondary text-white" data-i18n="about.skill5">Nauwkeurig en georganiseerd</li>
+                                <li class="list-group-item bg-secondary text-white" data-i18n="about.skill6">Flexibel inzetbaar</li>
+                                <li class="list-group-item bg-secondary text-white" data-i18n="about.skill7">Rustig en stressbestendig</li>
+                                <li class="list-group-item bg-secondary text-white" data-i18n="about.skill8">Hardwerkend</li>
+                                <li class="list-group-item bg-secondary text-white" data-i18n="about.skill9">Leergierig en staat open voor nieuwe programmeertalen</li>
                             </ul>
                         </div>
                     </div>
@@ -113,21 +111,22 @@
                 <div class="col-md-6">
                     <div class="card bg-secondary h-100 border shadow-lg rounded-4">
                         <div class="card-body p-4 text-white">
-                            <h2 class="h3 card-title text-center mb-4 fw-bold text-white" data-i18n="about.extra.title">Extra information</h2>
+                            <h2 class="h3 card-title text-center mb-4 fw-bold text-white" data-i18n="about.extra.title">Extra informatie</h2>
                             <div class="mb-4">
-                                <h3 class="h5 fw-bold mb-3 text-white" data-i18n="about.interests.title">Interests</h3>
+                                <h3 class="h5 fw-bold mb-3 text-white" data-i18n="about.interests.title">Interesses</h3>
                                 <ul class="list-unstyled">
-                                    <li class="mb-2 text-white"><i class="bi bi-check-circle-fill me-2"></i><span data-i18n="about.interest1">Web development</span></li>
-                                    <li class="mb-2 text-white"><i class="bi bi-check-circle-fill me-2"></i><span data-i18n="about.interest2">Game development</span></li>
+                                    <li class="mb-2 text-white"><i class="bi bi-check-circle-fill me-2"></i><span data-i18n="about.interest1">Webontwikkeling</span></li>
+                                    <li class="mb-2 text-white"><i class="bi bi-check-circle-fill me-2"></i><span data-i18n="about.interest2">Gameontwikkeling</span></li>
+                                    <li class="mb-2 text-white"><i class="bi bi-check-circle-fill me-2"></i><span data-i18n="about.interest3">Programmeren met AI en hoe AI werkt</span></li>
                                 </ul>
                             </div>
                             <hr class="my-4">
                             <div>
-                                <h3 class="h5 fw-bold mb-3 text-white" data-i18n="about.goals.title">Goals</h3>
+                                <h3 class="h5 fw-bold mb-3 text-white" data-i18n="about.goals.title">Doelen</h3>
                                 <ul class="list-unstyled">
-                                    <li class="mb-2 text-white"><i class="bi bi-arrow-right-circle-fill me-2"></i><span data-i18n="about.goal1">Obtain my Software Developer diploma</span></li>
-                                    <li class="mb-2 text-white"><i class="bi bi-arrow-right-circle-fill me-2"></i><span data-i18n="about.goal2">Learn more programming languages</span></li>
-                                    <li class="mb-2 text-white"><i class="bi bi-arrow-right-circle-fill me-2"></i><span data-i18n="about.goal3">Continue my studies after graduating</span></li>
+                                    <li class="mb-2 text-white"><i class="bi bi-arrow-right-circle-fill me-2"></i><span data-i18n="about.goal1">Diploma Software Developer behalen</span></li>
+                                    <li class="mb-2 text-white"><i class="bi bi-arrow-right-circle-fill me-2"></i><span data-i18n="about.goal2">Meer programmeertalen leren</span></li>
+                                    <li class="mb-2 text-white"><i class="bi bi-arrow-right-circle-fill me-2"></i><span data-i18n="about.goal3">Doorstuderen na mijn diploma</span></li>
                                 </ul>
                             </div>
                         </div>
@@ -140,35 +139,35 @@
                 <div class="col-12">
                     <div class="card bg-dark border shadow-lg rounded-4">
                         <div class="card-body p-4 p-md-5 text-white">
-                            <h2 class="h3 card-title text-center mb-4 fw-bold text-white" data-i18n="about.timeline.title">Experience &amp; education</h2>
+                            <h2 class="h3 card-title text-center mb-4 fw-bold text-white" data-i18n="about.timeline.title">Werkervaring &amp; opleiding</h2>
                             <ol class="timeline">
                                 <li class="timeline-item">
                                     <span class="timeline-icon"><i class="bi bi-briefcase-fill"></i></span>
-                                    <h3 class="h5 fw-bold mb-1" data-i18n="tl.gotrex.title">Software Developer Intern | Go-Trex</h3>
-                                    <p class="timeline-date mb-1" data-i18n="tl.gotrex.date">September 2026 – present · 1,000-hour internship</p>
-                                    <p class="mb-0" data-i18n="tl.gotrex.text">Maintaining and improving software, finding and fixing bugs, and testing software for functionality and reliability.</p>
+                                    <h3 class="h5 fw-bold mb-1" data-i18n="tl.gotrex.title">Stagiair Software Developer | Go-Trex</h3>
+                                    <p class="timeline-date mb-1" data-i18n="tl.gotrex.date">September 2026 – heden · stage van 1.000 uur</p>
+                                    <p class="mb-0" data-i18n="tl.gotrex.text">Software onderhouden en verbeteren, bugs opsporen en oplossen, en software testen op functionaliteit en betrouwbaarheid.</p>
                                 </li>
                                 <li class="timeline-item">
                                     <span class="timeline-icon"><i class="bi bi-briefcase-fill"></i></span>
-                                    <h3 class="h5 fw-bold mb-1" data-i18n="tl.kwalitaria.title">Scooter delivery driver | Kwalitaria Keizershof</h3>
-                                    <p class="timeline-date mb-1" data-i18n="tl.kwalitaria.date">February 2025 – September 2026</p>
-                                    <p class="mb-0" data-i18n="tl.kwalitaria.text">Delivering meals and helping customers in a friendly way, cleaning, and supporting colleagues in the restaurant.</p>
+                                    <h3 class="h5 fw-bold mb-1" data-i18n="tl.kwalitaria.title">Scooterbezorger | Kwalitaria Keizershof</h3>
+                                    <p class="timeline-date mb-1" data-i18n="tl.kwalitaria.date">Februari 2025 – september 2026</p>
+                                    <p class="mb-0" data-i18n="tl.kwalitaria.text">Maaltijden bezorgen en klanten vriendelijk te woord staan, schoonmaakwerkzaamheden uitvoeren en collega's ondersteunen in het restaurant.</p>
                                 </li>
                                 <li class="timeline-item">
                                     <span class="timeline-icon"><i class="bi bi-mortarboard-fill"></i></span>
                                     <h3 class="h5 fw-bold mb-1" data-i18n="tl.roc.title">Software Developer | ROC Mondriaan</h3>
-                                    <p class="timeline-date mb-0" data-i18n="tl.roc.date">2024 – 2027 (expected)</p>
+                                    <p class="timeline-date mb-0" data-i18n="tl.roc.date">2024 – 2027 (verwacht)</p>
                                 </li>
                                 <li class="timeline-item">
                                     <span class="timeline-icon"><i class="bi bi-mortarboard-fill"></i></span>
                                     <h3 class="h5 fw-bold mb-1" data-i18n="tl.wolfert.title">VMBO-TL/MAVO | Wolfert Lansing</h3>
-                                    <p class="timeline-date mb-0" data-i18n="tl.wolfert.date">Completed in 2024</p>
+                                    <p class="timeline-date mb-0" data-i18n="tl.wolfert.date">Afgerond in 2024</p>
                                 </li>
                                 <li class="timeline-item">
                                     <span class="timeline-icon"><i class="bi bi-briefcase-fill"></i></span>
-                                    <h3 class="h5 fw-bold mb-1" data-i18n="tl.fladderak.title">Logistics employee (holiday job) | Fladderak Industriële Verpakkingen B.V.</h3>
-                                    <p class="timeline-date mb-1" data-i18n="tl.fladderak.date">September 2022 – February 2025</p>
-                                    <p class="mb-0" data-i18n="tl.fladderak.text">Administrative tasks, loading and unloading containers, and measuring and weighing imported products during school holidays.</p>
+                                    <h3 class="h5 fw-bold mb-1" data-i18n="tl.fladderak.title">Logistiek medewerker (vakantiewerk) | Fladderak Industriële Verpakkingen B.V.</h3>
+                                    <p class="timeline-date mb-1" data-i18n="tl.fladderak.date">September 2022 – februari 2025</p>
+                                    <p class="mb-0" data-i18n="tl.fladderak.text">Administratieve werkzaamheden, containers laden en lossen, en geïmporteerde producten meten en wegen tijdens schoolvakanties.</p>
                                 </li>
                             </ol>
                         </div>
@@ -180,7 +179,7 @@
 
     <footer class="bg-dark text-white text-center py-4 mt-5">
         <div class="container">
-            <p class="mb-0">&copy; <span class="current-year">2026</span> <span data-i18n="footer.made">Made by Jason Bodde.</span></p>
+            <p class="mb-0">&copy; <span class="current-year">2026</span> <span data-i18n="footer.made">Gemaakt door Jason Bodde.</span></p>
         </div>
     </footer>
 

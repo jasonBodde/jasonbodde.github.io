@@ -1,62 +1,56 @@
-// Portfolio website: language switch (EN/NL), footer year and scroll animations.
+// Portfolio website: language switch (NL/EN), footer year and scroll animations.
 (function () {
     'use strict';
 
     // ---------- Language ----------
-    // The HTML contains the English text. Dutch translations live in lang/nl.json.
-    // Elements with data-i18n="key" get their text replaced; data-i18n-alt,
-    // data-i18n-content and data-i18n-aria-label do the same for those attributes.
-    const SUPPORTED = ['en', 'nl'];
+    // The HTML contains the Dutch text (the default language). English translations
+    // live in lang/en.json. Elements with data-i18n="key" get their text replaced;
+    // data-i18n-alt, data-i18n-content and data-i18n-aria-label do the same for
+    // those attributes. The NL/EN buttons switch; the choice is remembered.
+    const DEFAULT_LANG = 'nl';
+    const SUPPORTED = ['nl', 'en'];
     const ATTRIBUTES = ['alt', 'content', 'aria-label'];
-    let dutchPromise = null;
+    let englishPromise = null;
 
     function savedLanguage() {
         try {
-            return localStorage.getItem('lang');
+            const saved = localStorage.getItem('lang');
+            return SUPPORTED.includes(saved) ? saved : DEFAULT_LANG;
         } catch (e) {
-            return null; // localStorage can be blocked (private mode)
+            return DEFAULT_LANG; // localStorage can be blocked (private mode)
         }
     }
 
-    function detectLanguage() {
-        const saved = savedLanguage();
-        if (SUPPORTED.includes(saved)) {
-            return saved;
-        }
-        const preferred = (navigator.languages && navigator.languages[0]) || navigator.language || 'en';
-        return preferred.toLowerCase().startsWith('nl') ? 'nl' : 'en';
-    }
-
-    function loadDutch() {
-        if (!dutchPromise) {
-            dutchPromise = fetch('lang/nl.json')
+    function loadEnglish() {
+        if (!englishPromise) {
+            englishPromise = fetch('lang/en.json')
                 .then(function (response) {
                     if (!response.ok) {
-                        throw new Error('Could not load lang/nl.json (' + response.status + ')');
+                        throw new Error('Could not load lang/en.json (' + response.status + ')');
                     }
                     return response.json();
                 })
                 .catch(function (error) {
-                    dutchPromise = null; // allow a retry later
+                    englishPromise = null; // allow a retry later
                     throw error;
                 });
         }
-        return dutchPromise;
+        return englishPromise;
     }
 
-    // dictionary = null means: restore the original English text
+    // dictionary = null means: restore the original Dutch text from the HTML
     function translatePage(dictionary) {
         document.querySelectorAll('[data-i18n]').forEach(function (el) {
-            if (!el.hasAttribute('data-i18n-en')) {
-                el.setAttribute('data-i18n-en', el.textContent);
+            if (!el.hasAttribute('data-i18n-original')) {
+                el.setAttribute('data-i18n-original', el.textContent);
             }
             const value = dictionary ? dictionary[el.getAttribute('data-i18n')] : undefined;
-            el.textContent = value !== undefined ? value : el.getAttribute('data-i18n-en');
+            el.textContent = value !== undefined ? value : el.getAttribute('data-i18n-original');
         });
 
         ATTRIBUTES.forEach(function (attr) {
             document.querySelectorAll('[data-i18n-' + attr + ']').forEach(function (el) {
-                const original = 'data-i18n-en-' + attr;
+                const original = 'data-i18n-original-' + attr;
                 if (!el.hasAttribute(original)) {
                     el.setAttribute(original, el.getAttribute(attr) || '');
                 }
@@ -77,15 +71,15 @@
     function setLanguage(lang) {
         function apply(dictionary) {
             translatePage(dictionary);
-            const shown = dictionary ? 'nl' : 'en';
+            const shown = dictionary ? 'en' : 'nl';
             document.documentElement.lang = shown;
             markActiveButton(shown);
         }
 
-        if (lang === 'nl') {
-            loadDutch().then(apply).catch(function (error) {
+        if (lang === 'en') {
+            loadEnglish().then(apply).catch(function (error) {
                 console.warn(error);
-                apply(null); // fall back to English
+                apply(null); // fall back to Dutch
             });
         } else {
             apply(null);
@@ -104,7 +98,7 @@
                 setLanguage(lang);
             });
         });
-        setLanguage(detectLanguage());
+        setLanguage(savedLanguage());
     }
 
     // ---------- Footer year ----------
