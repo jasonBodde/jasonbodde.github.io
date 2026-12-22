@@ -228,6 +228,11 @@ html.js .card.project-card.animate-in:hover {
     object-fit: cover;
 }
 
+/* Show the top of tall screenshots (title instead of the middle) */
+.project-img-top {
+    object-position: top;
+}
+
 .tech-logo {
     width: auto;
     height: 80px;
